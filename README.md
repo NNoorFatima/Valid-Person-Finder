@@ -85,3 +85,4 @@ To fulfill the bonus criteria, this tool employs a fully autonomous CrewAI pipel
 **5. Formatter:** Enforces strict Pydantic schema adherence to ensure the final output is programmatic JSON without conversational filler.
 
 ## Demo Video 
+link: https://drive.google.com/drive/folders/1D7V8t_2uy8LD-lwqEfjuIVxEF3fEvQTU?usp=drive_link
