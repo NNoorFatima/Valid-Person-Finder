@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+crewai
+groq
+ddgs
+# duckduckgo-search
+pydantic
+python-dotenv
+litellm
